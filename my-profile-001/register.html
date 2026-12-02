@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>สมัครสมาชิก | My Profile</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="register.js" defer></script>
+  </head>
+  <body>
+    <nav class="site-nav" aria-label="เมนูหลัก">
+      <a class="nav-brand" href="index.html">My Profile</a>
+      <ul class="nav-links">
+        <li><a href="index.html">หน้าหลัก</a></li>
+        <li><a href="index.html#projects">ผลงาน</a></li>
+        <li><a href="index.html#calculator">คำนวณค่าบริการ</a></li>
+        <li><a href="register.html" class="nav-register active">สมัครสมาชิก</a></li>
+      </ul>
+    </nav>
+
+    <main class="register-card">
+      <h1>สมัครสมาชิก</h1>
+      <p class="register-subtitle">กรอกข้อมูลด้านล่างเพื่อสมัครสมาชิกเว็บไซต์ Portfolio</p>
+
+      <form id="registerForm" class="register-form">
+        <div class="form-group">
+          <label for="fullName">1. ชื่อ-นามสกุล</label>
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            placeholder="กรอกชื่อ-นามสกุลของคุณ"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">2. อีเมล</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password">3. รหัสผ่าน</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="อย่างน้อย 6 ตัวอักษร"
+            minlength="6"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">4. เบอร์โทรศัพท์</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="08X-XXX-XXXX"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="birthDate">5. วันเดือนปีเกิด</label>
+          <input
+            type="date"
+            id="birthDate"
+            name="birthDate"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label>6. เพศ</label>
+          <div class="option-group">
+            <label class="option-item" for="genderMale">
+              <input type="radio" id="genderMale" name="gender" value="ชาย" required /> ชาย
+            </label>
+            <label class="option-item" for="genderFemale">
+              <input type="radio" id="genderFemale" name="gender" value="หญิง" /> หญิง
+            </label>
+            <label class="option-item" for="genderOther">
+              <input type="radio" id="genderOther" name="gender" value="ไม่ระบุ" /> ไม่ระบุ
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>7. งานอดิเรก</label>
+          <div class="option-group">
+            <label class="option-item" for="hobbyRead">
+              <input type="checkbox" id="hobbyRead" name="hobbies" value="อ่านหนังสือ" /> อ่านหนังสือ
+            </label>
+            <label class="option-item" for="hobbyMusic">
+              <input type="checkbox" id="hobbyMusic" name="hobbies" value="ฟังเพลง" /> ฟังเพลง
+            </label>
+            <label class="option-item" for="hobbyCode">
+              <input type="checkbox" id="hobbyCode" name="hobbies" value="เขียนโปรแกรม" /> เขียนโปรแกรม
+            </label>
+            <label class="option-item" for="hobbyGame">
+              <input type="checkbox" id="hobbyGame" name="hobbies" value="เล่นเกม" /> เล่นเกม
+            </label>
+            <label class="option-item" for="hobbySport">
+              <input type="checkbox" id="hobbySport" name="hobbies" value="ออกกำลังกาย" /> ออกกำลังกาย
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="education">8. ระดับการศึกษา</label>
+          <select id="education" name="education" required>
+            <option value="">-- กรุณาเลือกระดับการศึกษา --</option>
+            <option value="มัธยมศึกษาตอนต้น">มัธยมศึกษาตอนต้น</option>
+            <option value="มัธยมศึกษาตอนปลาย / ปวช.">มัธยมศึกษาตอนปลาย / ปวช.</option>
+            <option value="อนุปริญญา / ปวส.">อนุปริญญา / ปวส.</option>
+            <option value="ปริญญาตรี">ปริญญาตรี</option>
+            <option value="ปริญญาโท หรือสูงกว่า">ปริญญาโท หรือสูงกว่า</option>
+          </select>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit">สมัครสมาชิก</button>
+          <button type="reset" class="btn-reset">ล้างข้อมูล</button>
+          <a href="index.html" class="btn-secondary">กลับหน้าหลัก</a>
+        </div>
+
+        <p id="registerMessage" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <p>My Developer Portfolio</p>
+      <p>สร้างด้วย HTML, CSS และ JavaScript</p>
+    </footer>
+  </body>
+</html>

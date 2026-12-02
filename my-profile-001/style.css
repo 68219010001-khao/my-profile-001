@@ -1,0 +1,390 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: aliceblue;
+    margin: 0;
+    padding: 30px 16px;
+    color: #5b7c87;
+}
+
+/* Navigation Bar */
+.site-nav {
+    max-width: 600px;
+    margin: 0 auto 24px;
+    padding: 12px 20px;
+    background-color: rgb(232, 203, 252);
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    box-shadow: 0 4px 14px rgba(188, 143, 143, 0.2);
+}
+
+.nav-brand {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: cornflowerblue;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #66334d;
+    background-color: #ffe4f0;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: #ff69b4;
+    color: #ffffff;
+}
+
+.nav-links a.nav-register {
+    background-color: #ff69b4;
+    color: #ffffff;
+}
+
+.nav-links a.nav-register:hover,
+.nav-links a.nav-register.active {
+    background-color: #e75480;
+}
+
+/* Main Cards */
+.profile-card,
+.register-card {
+    max-width: 600px;
+    margin: 24px auto;
+    padding: 30px;
+    background-color: rgb(232, 203, 252);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(188, 143, 143, 0.22);
+    line-height: 1.8;
+    color: #4a2337;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.photo {
+    max-width: 180px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 12px;
+    border: 4px solid #ffe4f0;
+}
+
+h1 {
+    color: cornflowerblue;
+    text-align: center;
+    margin: 0 0 12px;
+}
+
+h2 {
+    color: #e75480;
+}
+
+.profile-info p {
+    margin: 6px 0;
+}
+
+/* Motto & Skills */
+.motto {
+    margin-top: 20px;
+    padding: 16px;
+    background-color: aliceblue;
+    border-left: 5px solid burlywood;
+    border-radius: 8px;
+}
+
+.motto h2 {
+    margin: 0 0 6px;
+    font-size: 1.1rem;
+}
+
+.motto p {
+    margin: 0;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.skills-list li {
+    padding: 6px 14px;
+    background-color: #ffe4f0;
+    color: #66334d;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Projects Section */
+.content-section {
+    width: 100%;
+    margin: 24px 0 0;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+}
+
+.eyebrow {
+    margin: 0 0 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    color: #e75480;
+}
+
+.section-heading h2 {
+    margin: 0 0 14px;
+    color: #1e40af;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 16px;
+}
+
+.project-card {
+    min-width: 0;
+    padding: 20px;
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #1d4ed8;
+}
+
+.project-card p {
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Greeting & Buttons */
+.greeting-box {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.greetingMessage {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #66334d;
+}
+
+button {
+    margin-top: 12px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+    background-color: #ff69b4;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #e75480;
+}
+
+/* Welcome & Calculator Sections */
+.welcome,
+.calculator {
+    max-width: 600px;
+    margin: 24px auto;
+    padding: 25px;
+    background-color: #ffe4f0;
+    border-radius: 16px;
+    text-align: center;
+    color: #66334d;
+    box-shadow: 0 4px 14px rgba(188, 143, 143, 0.16);
+}
+
+#result,
+#welcomeMessage {
+    color: #66334d;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+/* Registration Form */
+.register-subtitle {
+    text-align: center;
+    color: #66334d;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.register-form {
+    background-color: #ffe4f0;
+    padding: 24px;
+    border-radius: 15px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #66334d;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #f3b8d2;
+    border-radius: 10px;
+    background-color: aliceblue;
+    color: #4a2337;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 0 3px rgba(255, 105, 180, 0.2);
+}
+
+.option-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    padding: 10px 14px;
+    background-color: aliceblue;
+    border: 1px solid #f3b8d2;
+    border-radius: 10px;
+}
+
+.form-group .option-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+    margin-bottom: 0;
+    cursor: pointer;
+    color: #4a2337;
+}
+
+.option-item input[type="radio"],
+.option-item input[type="checkbox"] {
+    width: auto;
+    accent-color: #ff69b4;
+    cursor: pointer;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.form-actions button {
+    margin-top: 0;
+}
+
+.btn-reset {
+    background-color: #c084fc;
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+}
+
+.btn-reset:hover {
+    background-color: #a855f7;
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 20px;
+    background-color: aliceblue;
+    color: #66334d;
+    text-decoration: none;
+    font-size: 16px;
+    border: 1px solid #f3b8d2;
+    transition: background-color 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #ffd1e6;
+}
+
+.form-message {
+    margin-top: 18px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    display: none;
+}
+
+.form-message.success {
+    display: block;
+    background-color: aliceblue;
+    color: #1e40af;
+    border: 1px solid #bfdbfe;
+}
+
+.form-message.error {
+    display: block;
+    background-color: #fff0f5;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+}
+
+/* Footer */
+.site-footer {
+    max-width: 600px;
+    margin: 24px auto 0;
+    padding: 20px 16px;
+    background-color: #e268ea;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 16px;
+}
+
+.site-footer p {
+    margin: 4px 0;
+}
